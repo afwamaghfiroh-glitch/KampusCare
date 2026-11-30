@@ -8,8 +8,8 @@ Proyek ini dikerjakan untuk Ujian Tengah Semester (UTS) mata kuliah Pemrograman 
 
 | | |
 |---|---|
-| Nama | Noor Azkia Salsabila |
-| NIM | 240104040183 |
+| Nama | Afwa Magfiroh |
+| NIM | 240104040189 |
 | Kelas | TI 24 B |
 | Program Studi | Teknologi Informasi |
 | Fakultas | Dakwah dan Ilmu Komunikasi |
